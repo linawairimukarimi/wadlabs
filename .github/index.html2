@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lina Karimi | CV</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif}
+body{background:#0b1a2a;color:#e2e8f0}
+
+.container{max-width:1100px;margin:20px auto}
+
+/* HEADER STRIP */
+.header{
+    background:#1d5f91;
+    padding:25px;
+    display:grid;
+    grid-template-columns:100px 1fr 260px;
+    gap:20px;
+    border-radius:

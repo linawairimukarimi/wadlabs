@@ -4,7 +4,6 @@
         <meta charset="UTF-8">
         <title> Forms 101 </title>
         <head>
-
             <body>
                 <section id="simple-form">
                     <h2> Simple Form </h2>
@@ -27,7 +26,45 @@
                     <input type="submit" name="login" value="Login">
                     <input type="reset" id="reset" name="Clear">
                 </div>
-            </form> 
-        </section>id = chicken-recipe-form">
+            </form>
+            <section id="Chicken Recipe Form">
+                <h3>Chicken Recipe Form</h3>
+                <form method="post"action="process.php">
+                 <div class="form group">
+                    <label for="recipe-title">
+                        Recipe Title
+                    </label>
+                    <input id="recipe-title" type="text"
+                    name="recipe-title"
+                    required>
+                 </div>  
+                  <div class="form group">
+                    <label for="dry-ingredients">
+                        Dry Ingredients
+                    </label>
+                    <input id="dry-ingredients" type="checkbox"
+                    name="dry-ingredients" value="salt"
+                    required> salt
+                    <input id="cayene" type="checkbox"
+                    name="dry-ingredients" value="cayene"
+                    required> cayene
+                    <input id="thyme" type="checkbox"
+                    name="dry-ingredients" value="thyme"
+                    required> Thyme
+                    </div>
+                    <div class="form group">
+                        <label for="grilled">Grilled</label>
+                        <input name="grilled" id="grilled-no"
+                        value="1" type="radio"> No
+                        <input name="grilled" id="grilled-yes"
+                        value="1" type="radio"> Yes
+                    </div>
+                    <div class="form group">
+                        <label for="steps">Steps</label>
+                        <textarea name="steps" id="steps"></textarea>
+                    </div>
+                </form>
+            </section>
+        </section>
     </body>
 </html>

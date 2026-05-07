@@ -20,7 +20,7 @@ php/
 
 ## The Adventurer (Me)
 
-<h2 align="center">LINA karimi</h2>
+<h2 align="center">LINA KARIMI</h2>
 <table>
   <tbody>
     <tr>

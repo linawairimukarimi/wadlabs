@@ -1,0 +1,279 @@
+/* ============================================================
+   GTA VI HEADER LAB
+   ============================================================ */
+
+:root{
+
+    /* COLORS */
+
+    --bg-dark: #08131f;
+    --bg-card: #102030;
+
+    --primary: #ff4f87;
+    --secondary: #00d5d8;
+
+    --text-light: #fff8f2;
+    --text-muted: #b7c7d1;
+
+    /* FONTS */
+
+    --heading-font: Arial, sans-serif;
+
+    --body-font: Verdana, sans-serif;
+}
+
+
+/* ============================================================
+   GLOBAL RESET
+   ============================================================ */
+
+*{
+
+    margin: 0;
+
+    padding: 0;
+
+    box-sizing: border-box;
+}
+
+
+/* ============================================================
+   BODY
+   ============================================================ */
+
+body{
+
+    background-color: var(--bg-dark);
+
+    color: var(--text-light);
+
+    font-family: var(--body-font);
+
+    line-height: 1.7;
+
+    padding: 20px;
+}
+
+
+/* ============================================================
+   HEADER
+   ============================================================ */
+
+header{
+
+    padding: 30px;
+
+    margin-bottom: 20px;
+
+    border: 3px solid var(--secondary);
+
+    text-align: center;
+
+    border-radius: 10px;
+}
+
+
+/* ============================================================
+   HEADER H1
+   ============================================================ */
+
+header h1{
+
+    color: var(--primary);
+
+    font-size: 48px;
+
+    text-transform: uppercase;
+
+    letter-spacing: 4px;
+
+    margin-bottom: 15px;
+
+    font-family: var(--heading-font);
+}
+
+
+/* ============================================================
+   BOLD TEXT
+   ============================================================ */
+
+b{
+
+    color: var(--secondary);
+}
+
+
+/* ============================================================
+   NAVIGATION
+   ============================================================ */
+
+nav{
+
+    margin-bottom: 25px;
+}
+
+
+nav ul{
+
+    list-style: none;
+
+    text-align: center;
+}
+
+
+/* DIRECT CHILD SELECTOR */
+
+nav > ul > li{
+
+    display: inline-block;
+
+    margin: 10px;
+}
+
+
+/* DESCENDANT SELECTOR */
+
+nav ul li a{
+
+    color: var(--text-light);
+
+    text-decoration: none;
+
+    padding: 10px 15px;
+
+    border: 1px solid var(--secondary);
+
+    border-radius: 5px;
+}
+
+
+nav ul li a:hover{
+
+    background-color: var(--secondary);
+
+    color: black;
+}
+
+
+/* ============================================================
+   MAIN
+   ============================================================ */
+
+main{
+
+    margin-top: 20px;
+}
+
+
+/* ============================================================
+   SECTIONS
+   ============================================================ */
+
+section{
+
+    background-color: var(--bg-card);
+
+    padding: 25px;
+
+    margin-bottom: 25px;
+
+    border-left: 5px solid var(--primary);
+
+    border-radius: 10px;
+}
+
+
+/* ============================================================
+   HEADINGS
+   ============================================================ */
+
+h2{
+
+    color: var(--secondary);
+
+    margin-bottom: 15px;
+
+    text-transform: capitalize;
+
+    letter-spacing: 2px;
+}
+
+
+h4, h5{
+
+    color: var(--primary);
+
+    margin-top: 15px;
+
+    margin-bottom: 10px;
+}
+
+
+/* ============================================================
+   PARAGRAPHS
+   ============================================================ */
+
+p{
+
+    color: var(--text-muted);
+
+    margin-bottom: 15px;
+
+    line-height: 1.8;
+}
+
+
+/* ============================================================
+   LISTS
+   ============================================================ */
+
+ul, ol{
+
+    margin-left: 30px;
+
+    margin-bottom: 15px;
+}
+
+
+li{
+
+    margin-bottom: 8px;
+}
+
+
+/* ============================================================
+   IMAGE
+   ============================================================ */
+
+img{
+
+    border: 3px solid var(--secondary);
+
+    border-radius: 10px;
+
+    margin-top: 15px;
+}
+
+
+/* ============================================================
+   FOOTER
+   ============================================================ */
+
+footer{
+
+    text-align: center;
+
+    margin-top: 30px;
+
+    padding: 20px;
+
+    color: var(--text-muted);
+}
+
+
+hr{
+
+    border: 1px solid var(--secondary);
+
+    margin-bottom: 15px;
+}

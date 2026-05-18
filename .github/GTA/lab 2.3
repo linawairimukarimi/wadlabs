@@ -1,0 +1,284 @@
+/* ============================================================
+   GTA VI LISTS LAB
+   ============================================================ */
+
+:root{
+
+    --bg-dark: #08131f;
+
+    --bg-card: #102030;
+
+    --primary: #ff4f87;
+
+    --secondary: #00d5d8;
+
+    --text-light: #fff8f2;
+
+    --text-muted: #b7c7d1;
+}
+
+
+/* ============================================================
+   GLOBAL RESET
+   ============================================================ */
+
+*{
+
+    margin: 0;
+
+    padding: 0;
+
+    box-sizing: border-box;
+}
+
+
+/* ============================================================
+   BODY
+   ============================================================ */
+
+body{
+
+    background-color: var(--bg-dark);
+
+    color: var(--text-light);
+
+    font-family: Arial, sans-serif;
+
+    line-height: 1.7;
+
+    padding: 20px;
+}
+
+
+/* ============================================================
+   HEADER
+   ============================================================ */
+
+header{
+
+    background-color: var(--bg-card);
+
+    padding: 30px;
+
+    border-radius: 10px;
+
+    text-align: center;
+
+    margin-bottom: 30px;
+
+    border: 2px solid var(--secondary);
+}
+
+
+header h1{
+
+    color: var(--primary);
+
+    font-size: 48px;
+
+    text-transform: uppercase;
+
+    letter-spacing: 4px;
+
+    margin-bottom: 15px;
+}
+
+
+/* PSEUDO ELEMENT */
+
+header h1::after{
+
+    content: " 🎮";
+
+    color: var(--secondary);
+}
+
+
+/* ============================================================
+   NAVIGATION
+   ============================================================ */
+
+nav{
+
+    margin-bottom: 30px;
+}
+
+
+nav ul{
+
+    display: flex;
+
+    justify-content: center;
+
+    gap: 20px;
+
+    list-style: none;
+}
+
+
+nav ul li a{
+
+    text-decoration: none;
+
+    color: var(--text-light);
+
+    background-color: var(--primary);
+
+    padding: 10px 15px;
+
+    border-radius: 5px;
+}
+
+
+/* PSEUDO CLASS */
+
+nav ul li a:hover{
+
+    background-color: var(--secondary);
+
+    color: black;
+}
+
+
+/* ============================================================
+   MAIN SECTIONS
+   ============================================================ */
+
+section{
+
+    background-color: var(--bg-card);
+
+    padding: 25px;
+
+    margin-bottom: 25px;
+
+    border-left: 5px solid var(--primary);
+
+    border-radius: 10px;
+}
+
+
+h2{
+
+    color: var(--secondary);
+
+    margin-bottom: 15px;
+}
+
+
+h4, h5{
+
+    color: var(--primary);
+
+    margin-top: 15px;
+
+    margin-bottom: 10px;
+}
+
+
+/* ============================================================
+   PARAGRAPHS
+   ============================================================ */
+
+p{
+
+    color: var(--text-muted);
+
+    margin-bottom: 15px;
+}
+
+
+/* FIRST LETTER PSEUDO ELEMENT */
+
+p::first-letter{
+
+    color: var(--secondary);
+
+    font-size: 28px;
+
+    font-weight: bold;
+}
+
+
+/* FIRST LINE PSEUDO ELEMENT */
+
+p::first-line{
+
+    color: white;
+}
+
+
+/* ============================================================
+   LISTS
+   ============================================================ */
+
+ul, ol{
+
+    margin-left: 30px;
+
+    margin-bottom: 15px;
+}
+
+
+li{
+
+    margin-bottom: 10px;
+}
+
+
+/* MARKER PSEUDO ELEMENT */
+
+li::marker{
+
+    color: var(--secondary);
+
+    font-size: 18px;
+}
+
+
+/* BEFORE PSEUDO ELEMENT */
+
+li::before{
+
+    content: "★ ";
+
+    color: var(--primary);
+}
+
+
+/* ============================================================
+   IMAGE
+   ============================================================ */
+
+img{
+
+    border: 3px solid var(--secondary);
+
+    border-radius: 10px;
+
+    margin-top: 15px;
+}
+
+
+/* ============================================================
+   FOOTER
+   ============================================================ */
+
+footer{
+
+    text-align: center;
+
+    padding: 20px;
+
+    margin-top: 30px;
+
+    color: var(--text-muted);
+}
+
+
+hr{
+
+    margin-bottom: 15px;
+
+    border: 1px solid var(--secondary);
+}

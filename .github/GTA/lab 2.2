@@ -1,0 +1,411 @@
+<!--1. document type declaration (version of html) -->
+<!doctype html>
+<!--2. the root element -->
+<html lang="en">
+<!--3. head -->
+
+<head>
+    <!--4. meta elements -->
+    <meta charset="utf-8">
+    <meta name="author" content="BBIT">
+    <meta name="description"
+        content="Your ultimate GTA 6 fan page featuring the latest news, trailers, gameplay details, map leaks, characters, release updates, and community discussions for Grand Theft Auto VI. Stay updated with everything GTA 6">
+    <meta name="keywords"
+        content="GTA 6, Grand Theft Auto VI, GTA VI, GTA 6 news, GTA 6 trailer, GTA 6 gameplay, GTA 6 release date, Rockstar Games, Vice City, GTA 6 map, GTA 6 characters, GTA 6 leaks, GTA 6 updates, GTA 6 fan page, Grand Theft Auto 6">
+    <!--5. title -->
+    <title>GTA VI</title>
+    <!-- other elements that go here-->
+    <!-- styles, scripts, favicon -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400..700;1,400..700&family=Young+Serif&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="shortcut icon" href="https://www.rockstargames.com/VI/favicon.ico" type="image/x-icon">
+    <!-- embedded styles -->
+    <style>
+        /*element selector*/
+        p {
+            color: black;
+        }
+
+       
+    </style>
+</head>
+<!-- 6. the body (content goes here)-->
+
+
+<body>
+
+    <header>
+        <!-- an inline style -->
+        <h1 name="title">Grand Theft Auto VI</h1>
+
+        The next generation open-world crime game by <b>Rockstar Games</b>.
+
+        <!-- Add navigation semantic tag -->
+
+        <!-- Convert items into an unordered list -->
+
+        <!-- Wrap each item in a link (hyperlinks) -->
+
+        <!-- Add id links pointing to sections -->
+
+        <nav> <!-- semantic tag-->
+
+            <ul> <!-- an unordered list -->
+
+                <li>
+
+                    <!-- a link to a different page-->
+
+                    <a href="#about">About GTA 6 </a>
+
+                </li> <!-- a list item -->
+
+                <li>
+
+                    <!-- a link to another section of the current page-->
+
+                    <a href="#features">Features</a>
+
+                </li> <!-- a list item -->
+
+                <li>
+
+                    <!-- a link to another section of the current page-->
+
+                    <a href="#characters">Characters</a>
+
+                </li> <!-- a list item -->
+
+                <li>
+
+                    <!-- a link to a different website-->
+
+                    <a href="https://www.rockstargames.com/VI" target="_blank">
+
+                        Official Page
+
+                    </a>
+
+                </li> <!-- a list item -->
+
+            </ul>
+
+        </nav>
+
+    </header>
+
+    <!-- Add main semantic tag nav,aside, article, section-->
+    <main>
+        <!-- Add section with id="about" -->
+        <!-- Add section heading -->
+        <!-- Add paragraphs -->
+        <!-- Make "GTA 6" bold -->
+        <!-- Make "Vice City" italic -->
+        <!-- Add title attribute to second paragraph -->
+        <section id="about" name="about">
+            <h2>About the Game</h2>
+            <p> <b>GTA 6</b> is expected to take players back to
+                <i>Vice City</i> with a massive open world, new characters, and improved
+                gameplay mechanics.
+            </p>
+        </section>
+
+
+        <!-- Add section with id="features" -->
+        <!-- Add subsection headings -->
+        <!-- Convert first group into unordered list -->
+        <!-- Convert second group into ordered list -->
+        <section id="features">
+            <h2>Expected Features</h2>
+            <h5>Gameplay Features</h5>
+            <ul>
+                <li>Open world exploration</li>
+                <li>Dynamic weather system</li>
+                <li>Multiple playable characters</li>
+                <li>Improved AI</li>
+            </ul> <!-- unordered list (ul) bullets (...)-->
+
+            <h5>New Improvements</h5>
+            <ol>
+                <li>Better graphics</li>
+                <li>Larger map</li>
+                <li>Realistic NPC behavior</li>
+                <li>Enhanced vehicles</li>
+            </ol> <!-- ordered list (ol) 1,2,3.. -->
+        </section>
+
+        <!-- Add section with id="characters" -->
+        <!-- Use article tag for each character -->
+        <!-- Add headings for names -->
+        <!-- Add paragraphs -->
+        <!-- Make "first female protagonists" bold -->
+        <!-- Make "Bonnie and Clyde" italic -->
+        <section id="characters">
+            <h2>Main Characters</h2>
+            <article>
+                <h4>Lucia</h4>
+                <p>Lucia is one of the first female protagonists in GTA history. She is known for her bold personality
+                    and criminal
+                    background.</p>
+            </article>
+            <article>
+                <h4>Jason</h4>
+                <p>Jason partners with Lucia in a story inspired by Bonnie and Clyde-style adventures.
+                </p>
+            </article>
+        </section>
+
+        <!-- Add section for image -->
+        <!-- Add image tag below -->
+        <!-- Use src attribute -->
+        <!-- Use alt attribute -->
+        <!-- Use width attribute -->
+        <section id="logo">
+            <h2>Game Preview</h2>
+            <img src="https://www.rockstargames.com/VI/_next/image?url=%2FVI%2F_next%2Fstatic%2Fmedia%2FJason_and_Lucia_01_With_Logos_landscape.8596f77a.jpg&w=3840&q=75"
+                alt="GTA 6 Logo image" width="50%">
+        </section>
+        <!-- Close main semantic tag -->
+    </main>
+
+    <footer>
+        <!-- Add footer semantic tag -->
+        <!-- Wrap content in paragraph -->
+        <!-- Add horizontal rule above footer -->
+        <hr>
+        <p> ©️ 2026 GTA 6 Fan Page | Created for HTML Learning</p>
+
+    </footer>
+</body>
+
+</html>
+/* ============================================================
+   GTA VI FAN PAGE COLOR SYSTEM
+   Inspired by the official GTA VI visual style
+   ============================================================ 
+  
+   CSS Colors
+    - named e.g. blue, green (limited)
+    - hex - use hexadecimal values (0-9A-F) e.g. #RRGGBB #FFFFFF(white), #000000(black) - (Most common in web design)
+    - rgb - use 0-255 e.g. rgb(255,255,255) -white, rgb(0,0,0) - black
+    - rgba same as rgb but includes a transparency value between 0-1 (0 = invisible 1 = fully visible) (last item) e.g rgba(25,55,66,0.5) 
+*/
+
+/*
+:root targets the <html> element.
+It is the highest-level element on the page.
+Variables defined here become available everywhere in the stylesheet.
+*/
+:root {
+
+    /* ===============================
+       BACKGROUND COLORS
+       =============================== */
+
+    /* Deep night blue */
+    --col-bg-deep: #08131f;
+
+    /* Main dark surface */
+    --col-bg-mid: #102030;
+
+    /* Transparent glass effect */
+    --col-bg-light: rgba(16, 32, 48, 0.82);
+
+    /* ===============================
+       PRIMARY ACCENT COLORS
+       =============================== */
+
+    /* Neon cyan */
+    --col-cyan: #00d5d8;
+
+    /* Bright electric cyan */
+    --col-cyan-light: #4ff6ea;
+
+    /* GTA VI pink/coral */
+    --col-coral: #ff4f87;
+
+    /* Soft neon pink */
+    --col-pink-soft: #ff9bb3;
+
+    /* Sunset orange */
+    --col-sunset: #ff9f43;
+
+    /* Warm amber */
+    --col-amber: #ffc46b;
+
+    /* ===============================
+       TEXT COLORS
+       =============================== */
+
+    /* Main light text */
+    --col-cream: #fff8f2;
+
+    /* Secondary muted text */
+    --col-muted: #7ea0b3;
+}
+
+body {
+   font-family: 'Instrument Sans', sans-serif;
+   font-size: 16px;
+   font-weight: 400; /*normal*/
+   font-style: normal;
+   background-color: var(--col-cream);
+   /*short hand*/
+   margin: 0;
+   /*long hand version*/
+   margin-top: 0;
+   margin-right: 0;
+   margin-bottom: 0;
+   margin-left: 0;
+   line-height: 1.7;
+}
+/*group selector*/
+h1, h2{
+   font-family: 'Young Serif', serif;
+}
+
+header{
+   /*box model (padding)*/
+   padding-top: 5px;
+   padding-bottom: 20px;
+
+   /*box model (border)*/
+   border-bottom-width: 2px;
+   border-bottom-style: solid;
+   border-bottom-color: var(--col-cyan);
+
+   text-align: center;
+
+}
+/*various ways of selecting the  main heading (h1) given our html
+h1 (element selector)
+#mainheading (id selector)
+.headings (class selector)
+descendant selector (all elements within another element)
+*/
+header h1{
+   /*
+      Units
+   */   
+   font-size: 3.5em; /*3.5*16px , parent font size*/
+   letter-spacing: 8px;
+   text-transform: uppercase;
+   color: var(--col-coral);
+   /*box model*/
+   margin-left: 8px;
+   margin-bottom: 0;
+   margin-top: 0;
+   margin-right: 0;
+}
+/*
+direct child selector
+b
+*/
+header > b{
+   color: var(--col-sunset);
+   letter-spacing: 2px;
+   font-size: 0.95em; /*relative to parent font size*/
+}
+
+nav{
+   margin-top: 10px;
+}
+/*what selector is this?*/
+nav ul{
+   list-style: none;
+   padding: 0; /*top,bottom,left,right - 0*/
+   margin: 0; /*all margins */
+   
+   /*change the display of this element to flex*/
+   display: flex;
+   justify-content: center;
+   gap: 10px;
+}
+/*what selector is this?*/
+/*instead of using this, what other way could we select the 
+a tag given our elemnts in index.html
+*/
+nav ul li a{
+   color: var(--col-bg-deep);
+   text-decoration: none;
+   font-size: 1.1em;
+   letter-spacing: 2px;
+   text-transform: uppercase;
+   /*what regions do each of the four padding areas have
+      padding top?
+      padding bottom?
+      padding right?
+      padding left?
+   */
+   padding: 8px 18px;
+   border: 1px solid var(--col-cyan-light);
+   /*long hand border rule*/
+   border-width: 1px;
+   border-style: solid;
+   border-color: var(--col-cyan-light);
+   border-radius: 8px;
+}
+
+/*pseudo class selectors :hover, :root*/
+nav ul li a:hover{
+   background-color: var(--col-cyan);
+   border-color: var(--col-pink-soft);
+}
+
+main{
+   /*responsive 0-960px*/
+   max-width: 960px;
+   
+   margin-right: auto;
+   margin-left: auto;
+   margin-top: 20px;
+   margin-bottom: 20px;
+
+}
+
+section{
+   margin-bottom: 30px;
+   padding: 32px;
+   background-color: var(--col-bg-light);
+   border-radius: 5px;
+   border-left-style: solid;
+   border-left-color: var(--col-coral);
+   border-left-width: 7px;
+   /*transitions*/
+   transition-property: border-color;
+   transition-duration: 2s;
+   transition-timing-function: ease;
+   /*shorthand*/
+   transition: border-color 2s ease;
+}
+
+section:hover{
+   border-left-color: var(--col-cyan);
+}
+
+p{
+   color: var(--col-cream);
+}
+
+h5{
+   color: var(--col-amber);
+}
+
+main b{
+   color: var(--col-coral);
+}
+
+main i{
+   color: var(--col-cyan);
+}
+
+h2{
+   color: var(--col-sunset);
+   border-bottom: 2px solid var(--col-amber);
+   border-bottom-style: solid;
+   border-bottom-width: 2px;
+}

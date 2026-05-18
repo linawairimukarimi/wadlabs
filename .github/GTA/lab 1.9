@@ -1,0 +1,243 @@
+/* ============================================================
+   GTA VI FAN PAGE COLOR SYSTEM
+   ============================================================ */
+
+/*
+CSS Colors
+- named e.g blue, green
+- hex e.g #FFFFFF
+- rgb e.g rgb(255,255,255)
+- rgba includes transparency
+*/
+
+:root {
+
+    /* ===============================
+       BACKGROUND COLORS
+       =============================== */
+
+    --col-bg-deep: #08131f;
+    --col-bg-mid: #102030;
+    --col-bg-light: rgba(16, 32, 48, 0.82);
+
+    /* ===============================
+       PRIMARY ACCENT COLORS
+       =============================== */
+
+    --col-cyan: #00d5d8;
+    --col-cyan-light: #4ff6ea;
+    --col-coral: #ff4f87;
+    --col-pink-soft: #ff9bb3;
+    --col-sunset: #ff9f43;
+    --col-amber: #ffc46b;
+
+    /* ===============================
+       TEXT COLORS
+       =============================== */
+
+    --col-cream: #fff8f2;
+    --col-muted: #7ea0b3;
+
+    /* ===============================
+       FONT SYSTEM
+       =============================== */
+
+    /* Heading font */
+    --font-heading: "Young Serif", serif;
+
+    /* Body font with fallback fonts */
+    --font-body: "Instrument Sans", Arial, sans-serif;
+}
+
+
+/* ===============================
+   GLOBAL STYLES
+   =============================== */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* ===============================
+   BODY
+   =============================== */
+
+body{
+
+    background-color: var(--col-bg-deep);
+
+    color: var(--col-cream);
+
+    font-family: var(--font-body);
+
+    line-height: 1.6;
+
+    padding: 20px;
+}
+
+
+/* ===============================
+   HEADER
+   =============================== */
+
+header{
+
+    text-align: center;
+
+    padding: 30px;
+}
+
+
+h1{
+
+    font-family: var(--font-heading);
+
+    color: var(--col-coral);
+
+    font-size: 3rem;
+
+    margin-bottom: 15px;
+}
+
+
+/* ===============================
+   NAVIGATION
+   =============================== */
+
+nav ul{
+
+    list-style: none;
+
+    margin-top: 20px;
+}
+
+
+nav ul li{
+
+    display: inline-block;
+
+    margin: 10px;
+}
+
+
+nav ul li a{
+
+    color: var(--col-cyan);
+
+    text-decoration: none;
+
+    font-weight: bold;
+}
+
+
+nav ul li a:hover{
+
+    color: var(--col-coral);
+}
+
+
+/* ===============================
+   MAIN CONTENT
+   =============================== */
+
+main{
+
+    margin-top: 30px;
+}
+
+
+section{
+
+    background-color: var(--col-bg-light);
+
+    padding: 25px;
+
+    margin-bottom: 25px;
+
+    border-radius: 10px;
+}
+
+
+h2{
+
+    font-family: var(--font-heading);
+
+    color: var(--col-cyan);
+
+    margin-bottom: 15px;
+}
+
+
+h4, h5{
+
+    color: var(--col-pink-soft);
+
+    margin-top: 15px;
+
+    margin-bottom: 10px;
+}
+
+
+p{
+
+    margin-bottom: 15px;
+
+    color: var(--col-cream);
+}
+
+
+/* ===============================
+   LISTS
+   =============================== */
+
+ul, ol{
+
+    margin-left: 25px;
+
+    margin-bottom: 15px;
+}
+
+
+li{
+
+    margin-bottom: 8px;
+}
+
+
+/* ===============================
+   IMAGE
+   =============================== */
+
+img{
+
+    border-radius: 10px;
+
+    margin-top: 15px;
+
+    max-width: 100%;
+}
+
+
+/* ===============================
+   FOOTER
+   =============================== */
+
+footer{
+
+    text-align: center;
+
+    margin-top: 30px;
+
+    color: var(--col-muted);
+}
+
+
+hr{
+
+    margin-bottom: 15px;
+
+    border: 1px solid var(--col-muted);
+}

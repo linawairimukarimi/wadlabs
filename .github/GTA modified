@@ -152,6 +152,9 @@ GTA 6 Logo image
     <hr>
     <p>&copy; 2024 GTA 6 Fan Site. All rights reserved.</p>
 </footer>
-
+<script>
+    console.log("EMBEDDED JAVASCRIPT");
+</script>
+<script src="js/script.js"></script>
 </body>
 </html>

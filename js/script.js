@@ -13,8 +13,4 @@ age = 40; // Allowed for let
 course = "Computer Science"; // Allowed for var
 // university = "KCA University"; // Error: const cannot be reassigned
 
-// DATA TYPES
-let name = "Lina"; // string
-let isStudent = true; // boolean
-let score = 95; // number
-let hobbies = ["reading", "coding"]; // array
+

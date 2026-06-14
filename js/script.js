@@ -13,27 +13,129 @@ age = 40; // Allowed for let
 course = "Computer Science"; // Allowed for var
 // university = "KCA University"; // Error: const cannot be reassigned
 /**
- * 
- * @param {int} length 
- * @param {int} width
- * @return {int} area of the rectangle 
+ * A function that calculates the area of a rectangle
+ * @param {int} height 
+ * @param {int} width 
+ * @return {int} area of the rectangle
  */
-/*A function that calculates the area of a rectangle*/
-function calculateArea(length, width) { if(height == null){
-    console.log('height missing!')
-}else if (width == null){
-    console.log('width missing!')
-}else{
-    let area = length * width;
-    return area;
-}                    
- console.log(calculateArea(20, 3))//one output 60
- console.log(calculateArea(20))//one output width missing
-console.log(calculateArea() )//height  missing or?
+//function declaration
+function calculateArea(height, width){
+    if (height==null){
+      console.log("height is missing!")  
+    }
+    else if (width==null){
+        console.log("width is missing!")
+    }else{
+    let area=height*width;
+    return area
+    }
+    //return value
+    //console.log("function calculateArea")
+    //alert("function called/executed")
+}
+//return a value is NOT printing out
+//execution-called
+calculateArea(20,5)//function call
+console.log(calculateArea(20,5))//printing the return value of the function call
+console.log(calculateArea(20))//printing the return value of the function call
+console.log(calculateArea())//printing the return value of the function call
+
 //function expression
-const add = functio(number 1,number2){
-    return number1 + number2;
-}   
-console.log(add(4, 2))//output 6
-//arow fuctions
-const multiply =(x,y) =>  {
+const add=function(num1,num2){
+    return num1+num2;
+}
+console.log(add(5,10))
+
+//arrow function    
+const multiply=(x,y)=>x*y;
+console.log(multiply(5,10));
+
+/*Javascript Arrays (related) */
+
+const scores =[45, 56, 67, 67,  78];
+
+//access array_name[index]
+//78
+console.log(scores[4]);
+//67
+console.log(scores[2]);
+//45
+console.log(scores[0]);
+//56
+console.log(scores[1]);
+let student_names=["omondi", "wafula", "kiprotich", "nyambane", "toipan"];
+
+//print out kiprotich on the console window
+console.log(student_names[2])
+
+let governors=[
+    [47,"Johnson Sakaja"],
+    [1, "AbdullSwamad Sherrif"],
+    [21, "Irungu Kangata"],
+];
+//the governor of county number 1 is AbdulSwamad Sherrif 
+console.log("The governor of the county number", govervors[1][0], "is", governors[1][1])
+
+//map (perfom an operationon each element)
+let doubled=scores.map(x => x * 2); //multiply each score by 2
+console.log(doubled);
+
+//properties
+//The class has j students (student_names)
+console.log("The class has", student_names,length, "students");
+
+//Kenya has d governors
+console.log("Kenya has",governors,length,"governors");
+
+//for
+for(let index in scores){
+    console.log (scores[index])
+}
+
+//for of
+for(let score of scores){
+    console.log(score);
+}
+
+//forEach
+scores.forEach(function(score){
+    console.log("score:", score);
+});
+
+const sutdent = {
+    name:"Alice",
+    age:20,
+    passed:true,
+    grade:'A',
+    "admission number":183380,
+    course:"BBIT"
+    group:"2A"
+};
+//accessing items
+//student name
+console.log ('My name is',
+    student.name,"from",
+    student["admission number"],
+    "University"
+ );
+ //a method in the object
+ student .addAtendance();//addAttendance by 1
+ 
+console.log(student.attendance);//21
+// array b of objects
+let bbit_2b_students = [
+    {adm:232251,name:"Blessing"},
+    {adm:192977,name:"Ryan"},
+    {adm:22024,name:"Ambrose"},
+    {adm:220941,name:"Neema"},
+];
+//print out the names of all the students in bbit 2b using a loop 
+bbit_2b_students.forEach(function(student){
+    console.log(student.name);
+});
+//getting the keys of an object as an array
+console.log(student.keys())
+//getting the values of an object as an array
+console.log(student.values())
+//getting both keys and values of an object as an array 
+console.log(student.entries().toArray()) 

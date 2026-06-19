@@ -139,3 +139,68 @@ console.log(student.keys())
 console.log(student.values())
 //getting both keys and values of an object as an array 
 console.log(student.entries().toArray()) 
+//console.log(student.keys())
+console.log(Object.keys(student));
+console.log(Object.values(student));
+console.log(Object.entries(student));   
+
+//DOM- Document Object Model
+console.log(document);
+console.log(document);
+
+//Elements on our page (varaibles)
+const heading = document.querySelector('h1');
+console.log(heading);
+const previewImage = document.querySelector('img');
+console.log(previewImage);
+const aboutSection = document.getElementById('about');
+console.log(aboutSection);
+const allSections = document.querySelectorAll('section');
+console.log(allSections);
+ const allSections = document.querySelectorAll('section');
+console.log(allSections);
+const allNavLinks = document.querySelectorAll('nav a');
+console.log(allNavLinks);
+
+let aboutParagraph = document.querySelector('#about p');
+
+//change its text
+aboutParagraph.textContent ="This text was changed!";
+aboutParagraph.style.color = "red";
+//setting/setter - updating page from js
+const previewImage = document .querySelector('img');
+console.log(previewImage);
+//via the DOM
+previewImage.setAttribute("title","New title of image");
+previewImage.setAttribute("alt","New alt text for image");
+console.log(previewImage);
+console.log(previewImage.getAttribute("title"));
+console.log(previewImage.getAttribute("alt"));
+//event handling - user events (user vent - click,key even ts,scroll)
+//get the element of interest -- button with an id ofchangeTextbtn
+let changeTextbtn=document.querySelector('#changeTextbtn');
+let demoTextBtn = document.querySelector('#demoTextBtn');
+//add an event listener to the button
+changeTextbtn.addEventListener("click", function(event){
+    console.log("someone clicked me!");
+    demoTextBtn.textContent = "I have been changed when clicked!";
+    demoTextBtn.style.color = "orange";
+    demoTextBtn.style.fontSize = "16px";
+});
+//use case 2 
+let highlightSectionBtn = document.querySelector("#highlightSectionBtn");
+highlightSectionBtn.addEventListener("click", function(event){
+    document.querySelectorAll("section").classList.toggle("section-highlight");
+
+    //highlight all the sections
+    document.querySelectorAll("section").forEach(function(section){
+        section.classList.toggle("section-highlight");
+        
+    });
+});
+
+//get the textbox with id nameInput
+document.querySelector("#nameInput").addEventListener("input", 
+    function(event){
+        document.querySelector("#nameOutput").textContent = "Hello " + document.querySelector("#nameInput").value + "!"; 
+    });

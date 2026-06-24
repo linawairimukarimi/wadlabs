@@ -1,4 +1,4 @@
-// VARIABLE DECLARATION
+//VARIABLE DECLARATION
 let age = 20;
 var course = "BBIT";
 const university = "Strathmore University";
@@ -13,194 +13,273 @@ age = 40; // Allowed for let
 course = "Computer Science"; // Allowed for var
 // university = "KCA University"; // Error: const cannot be reassigned
 /**
- * A function that calculates the area of a rectangle
- * @param {int} height 
- * @param {int} width 
- * @return {int} area of the rectangle
+ * 
+ * @param {int} length 
+ * @param {int} width
+ * @return {int} area of the rectangle 
  */
-//function declaration
-function calculateArea(height, width){
-    if (height==null){
-      console.log("height is missing!")  
-    }
-    else if (width==null){
-        console.log("width is missing!")
-    }else{
-    let area=height*width;
-    return area
-    }
-    //return value
-    //console.log("function calculateArea")
-    //alert("function called/executed")
-}
-//return a value is NOT printing out
-//execution-called
-calculateArea(20,5)//function call
-console.log(calculateArea(20,5))//printing the return value of the function call
-console.log(calculateArea(20))//printing the return value of the function call
-console.log(calculateArea())//printing the return value of the function call
-
+//A function that calculates the area of a rectangle/
+function calculateArea(height, width) {
+if(height == null){
+    console.log('height missing!')
+}else if (width == null){
+    console.log('width missing!')
+}else{
+    let area = length * width;
+    return area;
+}     
+}               
+ console.log(calculateArea(20, 3))//one output 60
+ console.log(calculateArea(20))//one output width missing
+console.log(calculateArea() )//height  missing or?
 //function expression
-const add=function(num1,num2){
-    return num1+num2;
-}
-console.log(add(5,10))
+const add = function(number1,number2){
+    return number1 + number2;
+}  
+console.log(add(4, 2))//output 6
+//arow fuctions
+const multiply =(x,y) =>  {
+    return x * y;
+}   
 
-//arrow function    
-const multiply=(x,y)=>x*y;
-console.log(multiply(5,10));
+//JAVASCRIPT ARRAYS
+const score = [45,56,67,67,78];
 
-/*Javascript Arrays (related) */
-
-const scores =[45, 56, 67, 67,  78];
-
-//access array_name[index]
+// access array name [index]
 //78
-console.log(scores[4]);
+console.log(score[4]);
 //67
-console.log(scores[2]);
+console.log(score[3]);
 //45
-console.log(scores[0]);
+console.log(score[0]);
 //56
-console.log(scores[1]);
-let student_names=["omondi", "wafula", "kiprotich", "nyambane", "toipan"];
+console.log(score[1])
+let students_names = ["Omondi","Wafula","Kiprotich","Nyambane","Toipan"];
 
-//print out kiprotich on the console window
-console.log(student_names[2])
+//Print out Kiprotich on the console window
+console.log(students_names["Kiprotich"]);
 
-let governors=[
+let governors = [
     [47,"Johnson Sakaja"],
-    [1, "AbdullSwamad Sherrif"],
-    [21, "Irungu Kangata"],
+    [1,"Abdullswamad Sherrif"],
+    [21,"Irung'u Kangata"]
 ];
-//the governor of county number 1 is AbdulSwamad Sherrif 
-console.log("The governor of the county number", govervors[1][0], "is", governors[1][1])
+// The Governor of county number 1 is Abdillswamad Sherrif
+console.log("the Governor of county number", governors[1][0]," is", " ,governor[1][1]");
 
-//map (perfom an operationon each element)
-let doubled=scores.map(x => x * 2); //multiply each score by 2
+//map (perform an operation on each element)
+let doubled = score.map(x => x * 2); //multipy each index by 2
 console.log(doubled);
 
 //properties
-//The class has j students (student_names)
-console.log("The class has", student_names,length, "students");
+//The class has  j students (student_names)
+console.log("The class has ", students_names.length, " students");
 
-//Kenya has d governors
-console.log("Kenya has",governors,length,"governors");
+//Kenya has B Governors
+console.log("Kenya has ",governors.length," governors");
 
 //for
-for(let index in scores){
-    console.log (scores[index])
+for(let index in score){
+    console.log(score[1]);
 }
 
-//for of
-for(let score of scores){
-    console.log(score);
+//For of 
+for(let index of score){
+    console.log(score[2]);
 }
 
 //forEach
-scores.forEach(function(score){
-    console.log("score:", score);
+score.forEach(function(score){
+    console.log("score: ",score);
 });
 
-const sutdent = {
-    name:"Alice",
-    age:20,
-    passed:true,
-    grade:'A',
-    "admission number":183380,
-    course:"BBIT"
-    group:"2A"
+const student = {
+    name: "Alice",
+    age: 20,
+    passed: true,
+    grade: 'A',
+    "admission number": 183380,
+    course: "BBIT",
+    group: "2A",
+    attendance: 20,
+    addAttendance: function(){
+        this.attendance +=1;
+    }
 };
-//accessing items
+
+//ACCESSING ITEMS 
 //student name
 console.log ('My name is',
-    student.name,"from",
+    student.name," from ",
     student["admission number"],
-    "University"
- );
- //a method in the object
- student .addAtendance();//addAttendance by 1
- 
-console.log(student.attendance);//21
-// array b of objects
+    " university"
+);
+
+//A method in the object
+student.addAttendance(); //add attendance by 1
+console.log(student.attendance); // 21
+
+//ARRAY OF OBJECTS
 let bbit_2b_students = [
-    {adm:232251,name:"Blessing"},
-    {adm:192977,name:"Ryan"},
-    {adm:22024,name:"Ambrose"},
-    {adm:220941,name:"Neema"},
+    {adm: 223251, name: "Blessing"},
+    {adm: 192997, name: "Ryan"},
+    {adm: 222024, name: "Ambrose"},
+    {adm: 220941, name: "Neema"}
 ];
-//print out the names of all the students in bbit 2b using a loop 
+
+//@TODO : Show looping of objects
+//Print out the names of all the students in bbit 2b using a loop 
 bbit_2b_students.forEach(function(student){
     console.log(student.name);
 });
-//getting the keys of an object as an array
-console.log(student.keys())
-//getting the values of an object as an array
-console.log(student.values())
-//getting both keys and values of an object as an array 
-console.log(student.entries().toArray()) 
-//console.log(student.keys())
+
+//Getting the keys of an object as an array
 console.log(Object.keys(student));
+
+//Getting the values of an object as an array
 console.log(Object.values(student));
-console.log(Object.entries(student));   
 
-//DOM- Document Object Model
-console.log(document);
-console.log(document);
+//Getting both keys and values of an object as an array
+console.log(Object.entries(student));
 
-//Elements on our page (varaibles)
-const heading = document.querySelector('h1');
+/* DOM - Document Object Model (Tree-like) */
+console.log(document);
+//console.log(document);
+
+
+//Elements on our page (variables)
+const heading = document.querySelector("#mainHeading");
 console.log(heading);
-const previewImage = document.querySelector('img');
+const previewImage = document.querySelector("img");
 console.log(previewImage);
 const aboutSection = document.getElementById('about');
 console.log(aboutSection);
+
+// All the Sections
 const allSections = document.querySelectorAll('section');
 console.log(allSections);
- const allSections = document.querySelectorAll('section');
-console.log(allSections);
-const allNavLinks = document.querySelectorAll('nav a');
+
+const allNavLinks = document.querySelectorAll("nav");
 console.log(allNavLinks);
 
-let aboutParagraph = document.querySelector('#about p');
+let aboutParagraph = document.querySelector("#about p");
 
-//change its text
-aboutParagraph.textContent ="This text was changed!";
+// Change its text
+aboutParagraph.textContent = "This text was changed!";
 aboutParagraph.style.color = "red";
-//setting/setter - updating page from js
-const previewImage = document .querySelector('img');
-console.log(previewImage);
-//via the DOM
-previewImage.setAttribute("title","New title of image");
-previewImage.setAttribute("alt","New alt text for image");
-console.log(previewImage);
-console.log(previewImage.getAttribute("title"));
-console.log(previewImage.getAttribute("alt"));
-//event handling - user events (user vent - click,key even ts,scroll)
-//get the element of interest -- button with an id ofchangeTextbtn
-let changeTextbtn=document.querySelector('#changeTextbtn');
-let demoTextBtn = document.querySelector('#demoTextBtn');
-//add an event listener to the button
-changeTextbtn.addEventListener("click", function(event){
-    console.log("someone clicked me!");
-    demoTextBtn.textContent = "I have been changed when clicked!";
-    demoTextBtn.style.color = "orange";
-    demoTextBtn.style.fontSize = "16px";
-});
-//use case 2 
-let highlightSectionBtn = document.querySelector("#highlightSectionBtn");
-highlightSectionBtn.addEventListener("click", function(event){
-    document.querySelectorAll("section").classList.toggle("section-highlight");
 
-    //highlight all the sections
+//Setting/setters - updating the page form JS
+
+// Via the DOM
+previewImage.setAttribute("title","New Title of Image");
+previewImage.setAttribute("alt","New alternate text for the image");
+console.log(previewImage.alt);
+console.log(previewImage.title);
+
+//Element Handlling - Events (user events - click, key events, scroll)
+
+//Get the element of interest - button with an id of changeTextBtn
+let changeTextBtn = document.querySelector("#changeTextBtn");
+let demoText = document.querySelector("#demoText");
+
+//We are handling the click event fo the bbutton with and id of changeTextBtn
+changeTextBtn.addEventListener("click",function(event){
+    console.log("Someone clicked me!");
+    demoText.textContent = "I have been changed when you clicked!";
+    demoText.style.color = "Orange";
+    demoText.style.fontSize = "16px";
+});
+
+//Use case 2
+let highlightSectionsBtn = document.querySelector("#highlightSectionsBtn");
+highlightSectionsBtn.addEventListener("click",function(event){
+    //one
+    document.querySelector("#about").classList.toggle("section-highlight");
+
+    //Hightlight all the sections
+    //Document.querySelectorAll("section").classList.toggle("section-highlight");
     document.querySelectorAll("section").forEach(function(section){
         section.classList.toggle("section-highlight");
-        
     });
 });
 
-//get the textbox with id nameInput
-document.querySelector("#nameInput").addEventListener("input", 
-    function(event){
-        document.querySelector("#nameOutput").textContent = "Hello " + document.querySelector("#nameInput").value + "!"; 
-    });
+
+//Get the textbox with id nameInput
+document.querySelector("#nameInput").addEventListener("input",function(event){
+
+    document.querySelector("#nameOutput").textContent = 
+    "Hello " + document.querySelector("#nameInput").value + "!";
+});
+
+//Case 4 - character counter
+let gtaCommentTextArea = document.querySelector("#commentInput");
+let charCountParagraph = document.querySelector("#charCount");
+
+gtaCommentTextArea.addEventListener("input",function(e){
+    //Code for the function goes here.(What will be executed)
+    console.log("typing...");
+
+    //Count the number of characters
+    let numberOfChars = gtaCommentTextArea.value.length;
+    console.log("number of characters: ",numberOfChars);
+    //Update the paragraph
+    charCountParagraph.textContent = "Characters: "+numberOfChars;
+
+    //Prevent the user form typing after 60
+    if(numberOfChars > 60){
+        //Prevent the default behaviour of the event
+        e.preventDefault();
+        gtaCommentTextArea.readOnly = true;
+    }else {
+        //Update the paragraph
+        charCountParagraph.textContent = "Characters: " + numberOfChars;
+
+    }
+    //Number of words
+
+
+});
+
+//Case 5 - keyboard events
+let keyOutputParagraph = document.querySelector("#keyOutput");
+//the event listener
+//Whenyou press a key, anywhere on the page coz
+//we've attatched it to the entire page and not just one element 
+document.addEventListener("keydown", function(event){
+    //Updating the paragraph
+    keyOutputParagraph.textContent = "You pressed: "+event.key;
+});
+
+//Case 6 - todo list, wish list
+let wishListInput = document.querySelector("#wishlistInput");
+let wishListButton = document.querySelector("#wishListButton");
+// <ul> </ul>
+let wishListItems = document.querySelector("#wishListItems");
+
+wishListButton.addEventListener("#click",function(event){
+    //Prevent the form from being submitted
+    event.preventDefaullt();
+    
+    //read whatever in in the wishListInput
+    let wishListInputValue = wishListInput.value;
+    //Update the list if the wishListInputValue
+    //what's the difference between != "" and null
+    if(wishListInputValue != ""){
+        //console.log(wishListInputValue);
+        let li = document.createElement("li)");
+        let button = document.createElement("#button");
+        button.textContent = "Delete";
+        li.textContent = wishListInputValue;
+
+        li.appendChild(button);
+
+        //we append the list to the UL
+        wishListItems.appendChild(li);
+
+        //finally we clear what the user typed in the input field
+        wishListInput.value = "";
+    }
+
+    //Update the list if the wishListInputValue != null
+
+});
